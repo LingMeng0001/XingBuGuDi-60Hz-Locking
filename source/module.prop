@@ -1,0 +1,6 @@
+id=planetprefs
+name=Xing Bu Gu Di 60Hz Locking
+version=v1.0
+versionCode=1
+author=whale
+description=星布谷地 60Hz 帧率锁定模块。检测游戏进程启动后立即写入配置，运行期间每 5 分钟写入一次，进程退出 5 秒后写入一次并进入空闲检测。适配 KernelSU（LKM 模式）与 Magisk。
